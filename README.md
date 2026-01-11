@@ -45,9 +45,5 @@ A beautiful, modern, and responsive Food Delivery web application built with **R
 4.  **Open in Browser**:
     Visit `http://localhost:5173` to see the app in action!
 
-## 📸 Screenshots
-
-*(Add screenshots of your beautiful app here)*
-
 ---
-Made with ❤️ by Kiran
+Made with ❤️ by Kiran S S
